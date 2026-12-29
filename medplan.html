@@ -301,21 +301,6 @@
       letter-spacing: 0.5px;
     }
 
-    /* Demo Section */
-    .demo-container {
-      background: white;
-      border-radius: 16px;
-      padding: 2rem;
-      box-shadow: 0 10px 25px -3px rgba(0, 0, 0, 0.1);
-      border: 1px solid var(--border-color);
-    }
-
-    .demo-image {
-      width: 100%;
-      border-radius: 8px;
-      border: 1px solid var(--border-color);
-    }
-
     /* Citation Section */
     .citation-box {
       background: var(--bg-secondary);
@@ -427,9 +412,6 @@
           <a href="https://github.com/JustinHsu1019/MedPlan" class="btn btn-primary">
             💻 Code
           </a>
-          <a href="http://justforpublicuse.com/" target="_blank" class="btn btn-secondary">
-            🚀 Live Demo
-          </a>
           <a href="https://arxiv.org/abs/2503.17900" class="btn btn-primary">
             📖 arXiv
           </a>
@@ -526,29 +508,6 @@
     </div>
   </section>
 
-  <!-- Demo Section -->
-  <section class="section section-light" id="demo">
-    <div class="container">
-      <h2 class="section-title">Clinical Application Demo</h2>
-      <p class="section-subtitle">
-        Interactive system for real-world clinical deployment
-      </p>
-
-      <div class="demo-container">
-        <a href="https://justforpublicuse.com" target="_blank" rel="noopener noreferrer">
-          <img src="static/images/medplan_demo.png" alt="MedPlan DEMO"
-            style="max-width: 100%; height: auto; border-radius: 12px; box-shadow: 0 10px 25px -3px rgba(0, 0, 0, 0.1); border: 1px solid var(--border-color);">
-        </a>
-        <div style="margin-top: 2rem; text-align: center;">
-          <p style="color: var(--text-secondary); margin-bottom: 1rem;">
-            The system provides physicians with an intuitive interface for generating structured, evidence-based
-            treatment plans
-          </p>
-        </div>
-      </div>
-    </div>
-  </section>
-
   <!-- Citation Section -->
   <section class="section">
     <div class="container">
@@ -616,7 +575,7 @@
     }, observerOptions);
 
     // Observe all cards and sections for animation
-    document.querySelectorAll('.architecture-card, .metric-card, .demo-container').forEach(el => {
+    document.querySelectorAll('.architecture-card, .metric-card').forEach(el => {
       el.style.opacity = '0';
       el.style.transform = 'translateY(20px)';
       el.style.transition = 'opacity 0.6s ease, transform 0.6s ease';
